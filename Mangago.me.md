@@ -1,3 +1,7 @@
+## Source name (for use in command line)
+
+`mangago`
+
 ## Series
 
 The series number for a manga is in the URL:
