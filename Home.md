@@ -1,6 +1,7 @@
 Welcome to the webtoondl wiki!
 
-[Command line reference](https://github.com/Ycmelon/webtoondl/wiki/Command-line-reference)
+## Commands
+- [webtoon download](https://github.com/Ycmelon/webtoondl/wiki/webtoon-download)
 
 ## Sources
 
