@@ -1,5 +1,3 @@
-# webtoondl download
-
 Downloads and outputs comics from given source and series.
 
 ```
