@@ -1,3 +1,7 @@
+## Source name (for use in command line)
+
+`webtoon`
+
 ## Series
 
 The series number for a Webtoon is in the URL:
