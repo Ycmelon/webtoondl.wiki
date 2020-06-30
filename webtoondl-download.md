@@ -1,7 +1,7 @@
 Downloads and outputs comics from given source and series.
 
 ```
-python main.py download source series [--range_start value] [--range_end value]
+python main.py download <source> <series> [--range_start=<value>] [--range_end=<value>]
 ```
 
 ## Parameters
@@ -12,7 +12,7 @@ A supported source ([list of supported sources](https://github.com/Ycmelon/webto
 
 ### `series`
 
-Series name/number for the source (details about series names/numbers in their respective wiki pages)
+Series name/number for the source (details in their respective wiki pages)
 
 ## Options
 
