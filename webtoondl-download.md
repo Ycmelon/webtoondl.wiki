@@ -18,19 +18,19 @@ Series name/number for the source (details in their respective wiki pages)
 
 ### `--range_start`
 
-_Default: `start`/`1`_
+> Default: `start`/`1`
 
 Start of range to download
 
 ### `--range_end`
 
-_Default: `end`_
+> Default: `end`
 
 End of range to download
 
 ### `--output_format`
 
-_Default: `combined`_
+> Default: `combined`
 
 Options:
 
@@ -38,4 +38,6 @@ Options:
 
 ### `--output_folder`
 
-_Default: `./downloads`_
+> Default: `./downloads`
+
+Output folder
