@@ -5,7 +5,7 @@
 ## Series
 
 The series number for a manga is in the URL:
-![Series number position in URL](https://github.com/Ycmelon/webtoondl/blob/master/.github/resources/mangago_series.png)
+![Series number position in URL](https://github.com/Ycmelon/webtoondl/blob/main/.github/resources/mangago_series.png)
 
 ## `?av=<number>`
 
